@@ -11,7 +11,7 @@ for app in \
   "/Applications/Zed.app" \
   "/Applications/Safari.app" \
   "/Applications/Claude.app" \
-  "/Applications/iTerm.app" \
+  "/Applications/Rex.app" \
   "/Applications/Slack.app" \
   "/System/Applications/System Settings.app"; do
   if [ -d "$app" ]; then dockutil --add "$app" --no-restart; fi

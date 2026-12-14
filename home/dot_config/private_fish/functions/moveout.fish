@@ -9,7 +9,6 @@ function moveout --description 'Readiness check before leaving this Mac'
         set fail 1
     end
     test $fail -eq 0; and echo "ok. before you wipe:"
-    echo "  iTerm2: Settings > General > Settings > Save Now, then dots"
     echo "  Raycast: Export Settings and Data to iCloud Drive. Remember the passphrase."
     echo "  Copy: ~/labs ~/Downloads ~/Desktop ~/Documents"
     return $fail
