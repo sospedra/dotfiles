@@ -3,38 +3,21 @@
     "commit": "",
     "pr": ""
   },
-  "model": "claude-opus-5-5",
+  "permissions": {
+    "defaultMode": "bypassPermissions"
+  },
+  "model": "fable",
+  "skillOverrides": {
+    "animate": "off",
+    "animation-vocabulary": "off",
+    "emil-design-eng": "off",
+    "find-animation-opportunities": "off",
+    "rust-skills": "off",
+    "pick-ui-library": "off",
+    "prototype": "off",
+    "review-animations": "off"
+  },
   "hooks": {
-    "Notification": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/Users/sospedra/.config/iterm2/cc-status"
-          }
-        ]
-      }
-    ],
-    "PermissionRequest": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/Users/sospedra/.config/iterm2/cc-status"
-          }
-        ]
-      }
-    ],
-    "PostToolUse": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/Users/sospedra/.config/iterm2/cc-status"
-          }
-        ]
-      }
-    ],
     "PreToolUse": [
       {
         "matcher": "Edit|Write|MultiEdit|NotebookEdit|Bash",
@@ -46,24 +29,6 @@
             "statusMessage": "Loading coding rules"
           }
         ]
-      },
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/Users/sospedra/.config/iterm2/cc-status"
-          }
-        ]
-      }
-    ],
-    "SessionEnd": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/Users/sospedra/.config/iterm2/cc-status"
-          }
-        ]
       }
     ],
     "SessionStart": [
@@ -71,7 +36,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "/Users/sospedra/.config/iterm2/cc-status"
+            "command": "/bin/sh -c 'rex __internal session-start --agent claude 2>/dev/null || true'",
+            "timeout": 5
           }
         ]
       }
@@ -86,54 +52,16 @@
             "statusMessage": "Linting reply voice"
           }
         ]
-      },
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/Users/sospedra/.config/iterm2/cc-status"
-          }
-        ]
-      }
-    ],
-    "StopFailure": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/Users/sospedra/.config/iterm2/cc-status"
-          }
-        ]
-      }
-    ],
-    "SubagentStop": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/Users/sospedra/.config/iterm2/cc-status"
-          }
-        ]
-      }
-    ],
-    "UserPromptSubmit": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/Users/sospedra/.config/iterm2/cc-status"
-          }
-        ]
       }
     ]
   },
   "enabledPlugins": {
     "cloudflare@cloudflare": true,
-    "context7@claude-plugins-official": true,
+    "context7@claude-plugins-official": false,
     "expo@expo-plugins": true,
     "frontend-design@claude-plugins-official": true,
     "superpowers@claude-plugins-official": true,
-    "typescript-lsp@claude-plugins-official": true,
+    "typescript-lsp@claude-plugins-official": false,
     "vercel@claude-plugins-official": true
   },
   "extraKnownMarketplaces": {
@@ -156,18 +84,36 @@
       "effortLevel": "xhigh"
     },
     "claude-opus-5": {
-      "effortLevel": "xhigh"
+      "effortLevel": "xhigh",
+      "autoCompactWindow": 1000000
     },
     "claude-opus-5-5": {
-      "effortLevel": "xhigh"
+      "effortLevel": "xhigh",
+      "autoCompactWindow": 1000000
+    },
+    "claude-sonnet-5-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-sonnet-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-haiku-5-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-opus-4-8": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-opus-4-7": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-fable-5-2": {
+      "effortLevel": "high"
     }
   },
   "tui": "fullscreen",
-  "permissions": {
-    "defaultMode": "bypassPermissions"
-  },
   "skipDangerousModePermissionPrompt": true,
   "skipWorkflowUsageWarning": true,
-  "agentPushNotifEnabled": true,
-  "inputNeededNotifEnabled": true
+  "switchModelsOnFlag": true,
+  "inputNeededNotifEnabled": true,
+  "agentPushNotifEnabled": true
 }
