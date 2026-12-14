@@ -1,0 +1,3 @@
+-- Rex config, migrated from iTerm2.
+-- iTerm2 had no GlobalKeyMap, an empty "Default" profile Keyboard Map, and no hotkey.
+-- cmd+k keeps the Rex default: the session picker (session.switch).
